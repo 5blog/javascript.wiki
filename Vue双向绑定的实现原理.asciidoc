@@ -1,2 +1,0 @@
-# 原理简介
-Vue 主要是使用Object对象的defineProperty属性，重写data的set和get函数来实现的其双向绑定
